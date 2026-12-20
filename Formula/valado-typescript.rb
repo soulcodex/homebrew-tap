@@ -7,25 +7,25 @@ class ValadoTypescript < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/soulcodex/valado/releases/download/v0.2.3/valado-typescript_0.2.3_darwin_arm64.tar.gz"
-      sha256 "6ddb65455e4e6bbb24d7aedc8457afcf2fe21d49a0f5d96cf950dc0fd627e478"
+      url "https://github.com/soulcodex/valado/releases/download/v0.3.0/valado-typescript_0.3.0_darwin_arm64.tar.gz"
+      sha256 "2afb7d207d6e638ccd69f00fcbe4b1475b7a2533b3aebfd1366a03d4e8cbd5a2"
     end
 
     on_intel do
-      url "https://github.com/soulcodex/valado/releases/download/v0.2.3/valado-typescript_0.2.3_darwin_amd64.tar.gz"
-      sha256 "af615248c623d5dda72e5566c3404c2c7807ba836d9ea3bfdb0bdaf43c1a87cf"
+      url "https://github.com/soulcodex/valado/releases/download/v0.3.0/valado-typescript_0.3.0_darwin_amd64.tar.gz"
+      sha256 "9be946773df423302a05182d02b74d69fda3ce720819ef719a58f830d2872beb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/soulcodex/valado/releases/download/v0.2.3/valado-typescript_0.2.3_linux_arm64.tar.gz"
-      sha256 "e401bbeed0e7b59f164019fca005803245d2deba0a4b79dde0993bed806a11f6"
+      url "https://github.com/soulcodex/valado/releases/download/v0.3.0/valado-typescript_0.3.0_linux_arm64.tar.gz"
+      sha256 "a9c1c496b15d12c22ff74cb239152cfa7ee22667e1e37bf7009d6fad257fcb15"
     end
 
     on_intel do
-      url "https://github.com/soulcodex/valado/releases/download/v0.2.3/valado-typescript_0.2.3_linux_amd64.tar.gz"
-      sha256 "d73e5cc837f104cfc28d76389cb74d2d3c9edda16b893a6e00a6f29fbfbe897b"
+      url "https://github.com/soulcodex/valado/releases/download/v0.3.0/valado-typescript_0.3.0_linux_amd64.tar.gz"
+      sha256 "937f6d20668586deacdd89fb66d5863e6782bca6c7c31ce908ce0f6d3fd1366a"
     end
   end
 
@@ -37,7 +37,6 @@ class ValadoTypescript < Formula
     valado = dep("valado").opt_bin/"valado"
     repository = testpath/"repository"
     repository.mkpath
-    system valado, "init", repository
     (repository/"package.json").write "{\"type\":\"module\"}\n"
     (repository/"tsconfig.json").write <<~JSON
       {"compilerOptions":{"module":"node16","moduleResolution":"node16"},"include":["src/**/*.ts"]}
