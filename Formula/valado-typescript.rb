@@ -7,25 +7,25 @@ class ValadoTypescript < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/soulcodex/valado/releases/download/v0.3.0/valado-typescript_0.3.0_darwin_arm64.tar.gz"
-      sha256 "2afb7d207d6e638ccd69f00fcbe4b1475b7a2533b3aebfd1366a03d4e8cbd5a2"
+      url "https://github.com/soulcodex/valado/releases/download/v0.3.1/valado-typescript_0.3.1_darwin_arm64.tar.gz"
+      sha256 "55a6d4152b39bc698fc83693a9b9c4b9f2a4d16f8681da989485f78ceeb06334"
     end
 
     on_intel do
-      url "https://github.com/soulcodex/valado/releases/download/v0.3.0/valado-typescript_0.3.0_darwin_amd64.tar.gz"
-      sha256 "9be946773df423302a05182d02b74d69fda3ce720819ef719a58f830d2872beb"
+      url "https://github.com/soulcodex/valado/releases/download/v0.3.1/valado-typescript_0.3.1_darwin_amd64.tar.gz"
+      sha256 "18e4aa0c70d5c63b0757f1940842304448ed20d0eb5b0d1e6f9d4e4eadd30caf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/soulcodex/valado/releases/download/v0.3.0/valado-typescript_0.3.0_linux_arm64.tar.gz"
-      sha256 "a9c1c496b15d12c22ff74cb239152cfa7ee22667e1e37bf7009d6fad257fcb15"
+      url "https://github.com/soulcodex/valado/releases/download/v0.3.1/valado-typescript_0.3.1_linux_arm64.tar.gz"
+      sha256 "7080cee2085d725a6aa74b08f86427bf1e30a3479105446815d845cbb8693d99"
     end
 
     on_intel do
-      url "https://github.com/soulcodex/valado/releases/download/v0.3.0/valado-typescript_0.3.0_linux_amd64.tar.gz"
-      sha256 "937f6d20668586deacdd89fb66d5863e6782bca6c7c31ce908ce0f6d3fd1366a"
+      url "https://github.com/soulcodex/valado/releases/download/v0.3.1/valado-typescript_0.3.1_linux_amd64.tar.gz"
+      sha256 "26c2cfddff9d655e707cb58be4f475e6672ac87f8ea3404fb74522ac91418411"
     end
   end
 
