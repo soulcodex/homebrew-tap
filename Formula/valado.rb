@@ -5,25 +5,25 @@ class Valado < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/soulcodex/valado/releases/download/v0.3.1/valado_0.3.1_darwin_arm64.tar.gz"
-      sha256 "0b4a130ed068ecfc3bb32b6fabe5887f405b2f50f6284510f6c8c354faca4265"
+      url "https://github.com/soulcodex/valado/releases/download/v0.3.2/valado_0.3.2_darwin_arm64.tar.gz"
+      sha256 "2918040045ec4cb6d476298df82088017251864cbac1ebd28aff3eb68a26cbf9"
     end
 
     on_intel do
-      url "https://github.com/soulcodex/valado/releases/download/v0.3.1/valado_0.3.1_darwin_amd64.tar.gz"
-      sha256 "53124837923180a950fb4d958455262cc39b7ac3662131a75f3b30885a4e5310"
+      url "https://github.com/soulcodex/valado/releases/download/v0.3.2/valado_0.3.2_darwin_amd64.tar.gz"
+      sha256 "c9470f1f399e3f75460cab6019f3b0cd503f263750a370c961283de3fe150682"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/soulcodex/valado/releases/download/v0.3.1/valado_0.3.1_linux_arm64.tar.gz"
-      sha256 "f1c003ed413c4675910adac8592332210395983909c5bba0ce3ae62eefbab156"
+      url "https://github.com/soulcodex/valado/releases/download/v0.3.2/valado_0.3.2_linux_arm64.tar.gz"
+      sha256 "ff6eb665355c82c7d758e70efe28a584331b00834bbda99e5f3e49f64d467af2"
     end
 
     on_intel do
-      url "https://github.com/soulcodex/valado/releases/download/v0.3.1/valado_0.3.1_linux_amd64.tar.gz"
-      sha256 "491236e224e45159c9555aa1c6d735bc50ef357cd159f3abfc7c7330e51cd89b"
+      url "https://github.com/soulcodex/valado/releases/download/v0.3.2/valado_0.3.2_linux_amd64.tar.gz"
+      sha256 "2b23ff82f585da2b9a765f59edad1586434ed271496ee20d9339d6a5b8ffda5e"
     end
   end
 
