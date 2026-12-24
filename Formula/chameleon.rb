@@ -5,25 +5,25 @@ class Chameleon < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/soulcodex/chameleon/releases/download/v0.1.1/chameleon_0.1.1_darwin_arm64.tar.gz"
-      sha256 "dcf05280312e21add65603e336bae93fd7c7c26668cf11a776488b4bfa0c1688"
+      url "https://github.com/soulcodex/chameleon/releases/download/v0.1.2/chameleon_0.1.2_darwin_arm64.tar.gz"
+      sha256 "e9db564308f3b13187e266830d29b2ec31cad5fcfd9fcff7b4c1f8cada04a856"
     end
 
     on_intel do
-      url "https://github.com/soulcodex/chameleon/releases/download/v0.1.1/chameleon_0.1.1_darwin_amd64.tar.gz"
-      sha256 "6a152ed4768e4dcbbad86ac4a68993655eb5862fb5d28fca12375607414c5073"
+      url "https://github.com/soulcodex/chameleon/releases/download/v0.1.2/chameleon_0.1.2_darwin_amd64.tar.gz"
+      sha256 "988536854b73d7c97f20573ce6d7585e9e6807cda96801ab6c4e634fa05f6c3e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/soulcodex/chameleon/releases/download/v0.1.1/chameleon_0.1.1_linux_arm64.tar.gz"
-      sha256 "7bef227779587ee6c3ffaebbb971accc42be2f0865ccf21cdd5827c47bc62a82"
+      url "https://github.com/soulcodex/chameleon/releases/download/v0.1.2/chameleon_0.1.2_linux_arm64.tar.gz"
+      sha256 "93f421c31fe83989b100d44d9e533b394518e4b3c40e780e9c2cf6f4dd1bd766"
     end
 
     on_intel do
-      url "https://github.com/soulcodex/chameleon/releases/download/v0.1.1/chameleon_0.1.1_linux_amd64.tar.gz"
-      sha256 "b53b70d4ad1b17c0786dc24f99933438c08c4b65046785fa16a9245ff3efe089"
+      url "https://github.com/soulcodex/chameleon/releases/download/v0.1.2/chameleon_0.1.2_linux_amd64.tar.gz"
+      sha256 "a91f83ca02d60531ad01ab712e418084fa609eb3ac28adb6d7a1b3c1104218c0"
     end
   end
 
